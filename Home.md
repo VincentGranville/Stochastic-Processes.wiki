@@ -14,34 +14,34 @@ Read the full article [here](https://www.datasciencecentral.com/profiles/blogs/f
 
 ## 1. General framework, notations and terminology
 
-Finding the equilibrium distribution
-Auto-correlation and spectral analysis
-Ergodicity, convergence, and attractors
-Space state, time state, and Markov chain approximations
-Examples
+* Finding the equilibrium distribution
+* Auto-correlation and spectral analysis
+* Ergodicity, convergence, and attractors
+* Space state, time state, and Markov chain approximations
+* Examples
 
 ## 2. Case study
 
-First fundamental theorem
-Second fundamental theorem
-Convergence to equilibrium: illustration
+* First fundamental theorem
+* Second fundamental theorem
+* Convergence to equilibrium: illustration
 
 ## 3. Applications
 
-Potential application domains
-Example: the golden ratio process
-Finding other useful b-processes
+* Potential application domains
+* Example: the golden ratio process
+* Finding other useful b-processes
 
 ## 4. Additional research topics
 
-Perfect stochastic processes
-Characterization of equilibrium distributions (the attractors)
-Probabilistic calculus and number theory, special integrals
+* Perfect stochastic processes
+* Characterization of equilibrium distributions (the attractors)
+* Probabilistic calculus and number theory, special integrals
 
 ## 5. Appendix
 
-Computing the auto-correlation at equilibrium
-Proof of the first fundamental theorem
-How to find the exact equilibrium distribution
+* Computing the auto-correlation at equilibrium
+* Proof of the first fundamental theorem
+* How to find the exact equilibrium distribution
 
 ## 6. Additional Resources
